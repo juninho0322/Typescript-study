@@ -26,6 +26,10 @@ type TestResult = {
   message?: string
 }
 
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor as new (
+  ...args: string[]
+) => (...args: unknown[]) => Promise<unknown>
+
 function formatValue(value: unknown) {
   if (typeof value === 'string') {
     return value
@@ -53,7 +57,7 @@ function createTestProgram(sourceCode: string, tests: ChallengeTest[]) {
   const testBlocks = tests
     .map((test) => {
       return `try {
-  const passed = Boolean((() => {
+  const passed = Boolean(await (async () => {
 ${test.code}
   })())
   __testResults.push({ name: ${JSON.stringify(test.name)}, passed })
@@ -112,7 +116,7 @@ export function ChallengeBox({
     window.localStorage.setItem(storageKey, JSON.stringify(saved))
   }, [result, sourceCode, storageKey])
 
-  function runChallengeCode() {
+  async function runChallengeCode() {
     const logs: string[] = []
     const learningConsole = {
       log: (...values: unknown[]) => {
@@ -122,7 +126,10 @@ export function ChallengeBox({
 
     try {
       if (!hasTests) {
-        const returnedValue = new Function('console', sourceCode)(learningConsole)
+        const returnedValue = await new AsyncFunction(
+          'console',
+          sourceCode,
+        )(learningConsole)
 
         if (returnedValue !== undefined) {
           logs.push(`return: ${formatValue(returnedValue)}`)
@@ -137,10 +144,10 @@ export function ChallengeBox({
       }
 
       // This is a small study runner. It executes your code, then the lesson tests.
-      const testResults = new Function(
+      const testResults = (await new AsyncFunction(
         'console',
         createTestProgram(sourceCode, tests),
-      )(learningConsole) as TestResult[]
+      )(learningConsole)) as TestResult[]
       const allPassed = testResults.every((test) => test.passed)
       const logText = logs.length > 0 ? `Console output:\n${logs.join('\n')}\n\n` : ''
 

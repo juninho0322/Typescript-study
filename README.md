@@ -17,12 +17,12 @@ Then open the local URL printed by Vite.
 
 The app has six study sections:
 
-- JavaScript foundations: 56 lessons
-- LEVEL 8 - TYPESCRIPT: 24 lessons
-- LEVEL 9 - REACT: 21 lessons
-- LEVEL 10 - REACT + TYPESCRIPT: 15 lessons
-- LEVEL 11 - ALGORITHMS: 23 lessons
-- LEVEL 12 - LOGIC PATTERNS: 16 lessons
+- JavaScript: 56 lessons
+- TypeScript: 50 lessons
+- React: 21 lessons
+- React + TypeScript: 15 lessons
+- Algorithms: 23 lessons
+- Logic Patterns: 16 lessons
 
 The roadmap currently follows this level structure:
 
@@ -41,7 +41,7 @@ The roadmap currently follows this level structure:
 
 It includes values, operators, conditionals, loops, strings, functions, objects, arrays, modules, promises, async/await, timers, fetch, async error handling, DOM selection, DOM events, forms, errors, classes, `this`, `Set`, `Map`, JSON, dates, algorithms, and practical app logic patterns.
 
-Lessons are grouped into expandable modules on the left. For example, the JavaScript `Functions` module contains all function styles and syntax variations, and the `Arrays` module contains array access, adding/removing, spread, destructuring, and array methods. TypeScript, React, and Algorithms use the same module pattern.
+Lessons are grouped into expandable modules on the left. The main app tabs stay as the six topics, and the `LEVEL` labels only appear inside each topic's sidebar modules.
 
 Each lesson includes:
 
@@ -73,7 +73,7 @@ src/
     ChallengeBoxStyled.ts Styled-components for the challenge runner
     LessonNavigation.tsx  Lesson buttons for the active section
     LessonNavigationStyled.ts Styled-components for lesson buttons
-    SectionTabs.tsx       Top navigation between the four sections
+    SectionTabs.tsx       Top navigation between the six main topics
     SectionTabsStyled.ts  Styled-components for section tabs
 
   data/

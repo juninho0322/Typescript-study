@@ -3,7 +3,7 @@ import type { Lesson, LessonSection } from '../types'
 export const sections: LessonSection[] = [
   {
     id: 'javascript',
-    title: 'JavaScript foundations',
+    title: 'JavaScript',
     description: 'Small language patterns you will use before React ever appears.',
     lessonGroups: [
       {
@@ -108,11 +108,11 @@ export const sections: LessonSection[] = [
   },
   {
     id: 'typescript',
-    title: 'LEVEL 8 - TYPESCRIPT',
+    title: 'TypeScript',
     description: 'How TypeScript describes values, function inputs, and reusable shapes.',
     lessonGroups: [
       {
-        title: 'Basic types',
+        title: 'LEVEL 8 - TYPESCRIPT: BASIC TYPES',
         description: 'Primitive values, inference, literals, and unions.',
         lessonIds: [
           'ts-primitives',
@@ -120,12 +120,14 @@ export const sections: LessonSection[] = [
           'ts-literal-types',
           'ts-type-narrowing',
           'ts-unions',
+          'ts-null-undefined',
+          'ts-type-assertions',
           'ts-any-unknown-never',
           'ts-tuples',
         ],
       },
       {
-        title: 'Object shapes',
+        title: 'LEVEL 8 - TYPESCRIPT: OBJECT SHAPES',
         description: 'Aliases, interfaces, optional properties, and arrays of objects.',
         lessonIds: [
           'ts-type-aliases',
@@ -135,14 +137,20 @@ export const sections: LessonSection[] = [
           'ts-typed-objects',
           'ts-readonly',
           'ts-index-signatures',
+          'ts-intersection-types',
+          'ts-record-type',
+          'ts-pick-omit',
         ],
       },
       {
-        title: 'Functions and advanced types',
+        title: 'LEVEL 8 - TYPESCRIPT: FUNCTIONS AND ADVANCED TYPES',
         description: 'Typed functions, return values, arrays, generics, and utility types.',
         lessonIds: [
           'ts-function-parameters',
           'ts-return-types',
+          'ts-function-types',
+          'ts-callback-types',
+          'ts-function-overloads',
           'ts-typed-arrays',
           'ts-generics',
           'ts-generic-constraints',
@@ -153,20 +161,56 @@ export const sections: LessonSection[] = [
           'ts-promises',
         ],
       },
+      {
+        title: 'LEVEL 8 - TYPESCRIPT: CLASSES AND MODULES',
+        description: 'Classes, modifiers, implements, imports, exports, and type-only imports.',
+        lessonIds: [
+          'ts-classes',
+          'ts-access-modifiers',
+          'ts-implements',
+          'ts-modules',
+          'ts-import-type',
+        ],
+      },
+      {
+        title: 'LEVEL 8 - TYPESCRIPT: TYPE TOOLS AND OPERATORS',
+        description: 'typeof, as const, satisfies, mapped types, conditional types, infer, and template literal types.',
+        lessonIds: [
+          'ts-typeof-operator',
+          'ts-as-const',
+          'ts-satisfies',
+          'ts-template-literal-types',
+          'ts-mapped-types',
+          'ts-conditional-types',
+          'ts-infer',
+        ],
+      },
+      {
+        title: 'LEVEL 8 - TYPESCRIPT: REAL APP DATA',
+        description: 'API responses, async functions, error states, forms, storage, and configuration objects.',
+        lessonIds: [
+          'ts-api-response-types',
+          'ts-async-functions',
+          'ts-error-state-types',
+          'ts-form-types',
+          'ts-local-storage-types',
+          'ts-config-types',
+        ],
+      },
     ],
   },
   {
     id: 'react',
-    title: 'LEVEL 9 - REACT',
+    title: 'React',
     description: 'React concepts before adding deeper TypeScript patterns.',
     lessonGroups: [
       {
-        title: 'Component basics',
+        title: 'LEVEL 9 - REACT: COMPONENT BASICS',
         description: 'Props, children, composition, and typed component contracts.',
         lessonIds: ['react-props', 'react-children', 'react-composition'],
       },
       {
-        title: 'State and events',
+        title: 'LEVEL 9 - REACT: STATE AND EVENTS',
         description: 'Changing values, input control, handlers, and shared state.',
         lessonIds: [
           'react-usestate',
@@ -181,7 +225,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Rendering and performance',
+        title: 'LEVEL 9 - REACT: RENDERING AND PERFORMANCE',
         description: 'Lists, filters, conditional UI, effects, hooks, memoization, and async UI.',
         lessonIds: [
           'react-rendering-lists',
@@ -199,11 +243,11 @@ export const sections: LessonSection[] = [
   },
   {
     id: 'reactTypescript',
-    title: 'LEVEL 10 - REACT + TYPESCRIPT',
+    title: 'React + TypeScript',
     description: 'Typed React props, events, hooks, reducers, context, and reusable component APIs.',
     lessonGroups: [
       {
-        title: 'Typed components',
+        title: 'LEVEL 10 - REACT + TYPESCRIPT: TYPED COMPONENTS',
         description: 'Props, children, optional props, unions, and component composition with TypeScript.',
         lessonIds: [
           'rts-typed-props',
@@ -214,7 +258,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Typed state and events',
+        title: 'LEVEL 10 - REACT + TYPESCRIPT: TYPED STATE AND EVENTS',
         description: 'useState, form events, click events, refs, and reducers with explicit types.',
         lessonIds: [
           'rts-usestate-types',
@@ -225,7 +269,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Typed app patterns',
+        title: 'LEVEL 10 - REACT + TYPESCRIPT: TYPED APP PATTERNS',
         description: 'Context, custom hooks, async data, lists, and generic reusable components.',
         lessonIds: [
           'rts-context-types',
@@ -239,11 +283,11 @@ export const sections: LessonSection[] = [
   },
   {
     id: 'algorithms',
-    title: 'LEVEL 11 - ALGORITHMS',
+    title: 'Algorithms',
     description: 'Classic algorithm patterns, searches, transformations, and data structures.',
     lessonGroups: [
       {
-        title: 'Simple transformations',
+        title: 'LEVEL 11 - ALGORITHMS: SIMPLE TRANSFORMATIONS',
         description: 'Basic string and number logic.',
         lessonIds: [
           'algo-find-max',
@@ -254,7 +298,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Lookup and counting',
+        title: 'LEVEL 11 - ALGORITHMS: LOOKUP AND COUNTING',
         description: 'Frequency maps, duplicates, and pair searching.',
         lessonIds: [
           'algo-linear-search',
@@ -266,7 +310,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Data structures and batching',
+        title: 'LEVEL 11 - ALGORITHMS: DATA STRUCTURES AND BATCHING',
         description: 'Stacks, queues, flattening, merging, and chunking.',
         lessonIds: [
           'algo-stack',
@@ -281,11 +325,11 @@ export const sections: LessonSection[] = [
   },
   {
     id: 'logicPatterns',
-    title: 'LEVEL 12 - LOGIC PATTERNS',
+    title: 'Logic Patterns',
     description: 'Practical app logic for products, carts, forms, filters, validation, and UI state.',
     lessonGroups: [
       {
-        title: 'Product and cart logic',
+        title: 'LEVEL 12 - LOGIC PATTERNS: PRODUCT AND CART LOGIC',
         description: 'Search, sort, filter, group, totals, and cart quantity logic.',
         lessonIds: [
           'logic-search-by-name',
@@ -297,7 +341,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'UI state logic',
+        title: 'LEVEL 12 - LOGIC PATTERNS: UI STATE LOGIC',
         description: 'Toggle, tabs, pagination, validation, empty states, and permissions.',
         lessonIds: [
           'logic-toggle-state',
@@ -309,7 +353,7 @@ export const sections: LessonSection[] = [
         ],
       },
       {
-        title: 'Data shaping logic',
+        title: 'LEVEL 12 - LOGIC PATTERNS: DATA SHAPING LOGIC',
         description: 'Normalize data, update items by id, combine filters, and calculate summaries.',
         lessonIds: [
           'logic-normalize-by-id',
@@ -1374,6 +1418,675 @@ console.log(item.quantity)`,
     challenge: 'Add a price property to CartItem and update the item.',
   },
   {
+    id: 'ts-null-undefined',
+    sectionId: 'typescript',
+    title: 'null and undefined',
+    explanation: 'null usually means intentionally empty. undefined usually means a value was not provided yet. TypeScript makes you handle both before using the value.',
+    code: `type User = {
+  name: string
+  email?: string
+  selectedPlan: string | null
+}
+
+function getEmail(user: User): string {
+  // email can be undefined because it is optional.
+  return user.email ?? 'No email'
+}
+
+function getPlan(user: User): string {
+  // selectedPlan can be null because empty is intentional.
+  return user.selectedPlan ?? 'No plan selected'
+}
+
+const user: User = { name: 'Ana', selectedPlan: null }
+
+console.log(getEmail(user))
+console.log(getPlan(user))`,
+    output: 'No email\nNo plan selected',
+    challenge: 'Write getDisplayName so it returns the name or "Guest" when the value is missing.',
+    challengeStarter: `function getDisplayName(name) {
+  // Return name when it exists, otherwise return 'Guest'.
+}`,
+    challengeTests: [
+      { name: 'uses a provided name', code: `return getDisplayName('Luis') === 'Luis'` },
+      { name: 'falls back for undefined', code: `return getDisplayName(undefined) === 'Guest'` },
+      { name: 'falls back for null', code: `return getDisplayName(null) === 'Guest'` },
+    ],
+  },
+  {
+    id: 'ts-type-assertions',
+    sectionId: 'typescript',
+    title: 'Type assertions',
+    explanation: 'A type assertion tells TypeScript you know a more specific type. Use it carefully, because it does not change the runtime value.',
+    code: `const input = document.querySelector('input') as HTMLInputElement | null
+
+if (input) {
+  console.log(input.value)
+}`,
+    output: 'The input value is safe to read after the null check.',
+    challenge: 'Read value from an object only after checking it exists.',
+    challengeStarter: `const field = { value: 'TypeScript' }
+
+// Create fieldValue from field.value.
+const fieldValue = ''`,
+    challengeTests: [
+      { name: 'fieldValue reads the value', code: `return fieldValue === 'TypeScript'` },
+    ],
+  },
+  {
+    id: 'ts-function-types',
+    sectionId: 'typescript',
+    title: 'Function types',
+    explanation: 'A function type describes the parameters and return value of a function stored in a variable or passed around.',
+    code: `type MathOperation = (left: number, right: number) => number
+
+const add: MathOperation = (left, right) => left + right
+
+console.log(add(2, 3))`,
+    output: '5',
+    challenge: 'Create a multiply function that matches a two-number function shape.',
+    challengeStarter: `const multiply = (left, right) => {
+  // Return the product.
+}`,
+    challengeTests: [
+      { name: 'multiplies 2 and 4', code: `return multiply(2, 4) === 8` },
+      { name: 'multiplies 5 and 0', code: `return multiply(5, 0) === 0` },
+    ],
+  },
+  {
+    id: 'ts-callback-types',
+    sectionId: 'typescript',
+    title: 'Callback types',
+    explanation: 'Callback types make it clear what kind of function another function expects. This is important for array methods, event handlers, and reusable helpers.',
+    code: `type Logger = (message: string) => void
+
+function runLogger(logger: Logger) {
+  logger('Saved')
+}
+
+runLogger((message) => console.log(message))`,
+    output: 'Saved',
+    challenge: 'Call a callback once with the message "Done".',
+    challengeStarter: `function notify(callback) {
+  // Call callback with 'Done'.
+}`,
+    challengeTests: [
+      { name: 'sends Done to callback', code: `let message = ''; notify((value) => message = value); return message === 'Done'` },
+    ],
+  },
+  {
+    id: 'ts-function-overloads',
+    sectionId: 'typescript',
+    title: 'Function overloads',
+    explanation: 'Overloads describe different ways one function can be called. The implementation handles the shared runtime logic.',
+    code: `function formatId(id: number): string
+function formatId(id: string): string
+function formatId(id: number | string): string {
+  return 'ID-' + id
+}
+
+console.log(formatId(42))
+console.log(formatId('abc'))`,
+    output: 'ID-42\nID-abc',
+    challenge: 'Create formatValue so it handles strings and numbers.',
+    challengeStarter: `function formatValue(value) {
+  // Return 'Value: ' plus the value.
+}`,
+    challengeTests: [
+      { name: 'formats a string', code: `return formatValue('tea') === 'Value: tea'` },
+      { name: 'formats a number', code: `return formatValue(7) === 'Value: 7'` },
+    ],
+  },
+  {
+    id: 'ts-intersection-types',
+    sectionId: 'typescript',
+    title: 'Intersection types',
+    explanation: 'An intersection combines multiple types into one. The final value must satisfy all the parts.',
+    code: `type Product = { id: number; name: string }
+type Priced = { price: number }
+
+type PricedProduct = Product & Priced
+
+const item: PricedProduct = { id: 1, name: 'Book', price: 12 }
+
+console.log(item.price)`,
+    output: '12',
+    challenge: 'Create one object that has user fields and permission fields.',
+    challengeStarter: `const adminUser = {
+  name: 'Ana',
+  // Add canEdit: true
+}`,
+    challengeTests: [
+      { name: 'has a name', code: `return adminUser.name === 'Ana'` },
+      { name: 'has canEdit permission', code: `return adminUser.canEdit === true` },
+    ],
+  },
+  {
+    id: 'ts-record-type',
+    sectionId: 'typescript',
+    title: 'Record type',
+    explanation: 'Record<Key, Value> describes an object where every key has the same value shape. It is useful for dictionaries and lookup tables.',
+    code: `type ProductById = Record<number, { name: string; price: number }>
+
+const products: ProductById = {
+  1: { name: 'Tea', price: 3 },
+  2: { name: 'Bread', price: 4 },
+}
+
+console.log(products[1].name)`,
+    output: 'Tea',
+    challenge: 'Create an object that stores scores by student name.',
+    challengeStarter: `const scoresByName = {
+  Ana: 0,
+  Ben: 0,
+}`,
+    challengeTests: [
+      { name: 'Ana has a score', code: `return typeof scoresByName.Ana === 'number' && scoresByName.Ana > 0` },
+      { name: 'Ben has a score', code: `return typeof scoresByName.Ben === 'number' && scoresByName.Ben > 0` },
+    ],
+  },
+  {
+    id: 'ts-pick-omit',
+    sectionId: 'typescript',
+    title: 'Pick and Omit',
+    explanation: 'Pick creates a type with only selected properties. Omit creates a type with selected properties removed.',
+    code: `type User = {
+  id: number
+  name: string
+  password: string
+}
+
+type UserPreview = Pick<User, 'id' | 'name'>
+type PublicUser = Omit<User, 'password'>
+
+const preview: UserPreview = { id: 1, name: 'Ana' }
+const publicUser: PublicUser = { id: 1, name: 'Ana' }
+
+console.log(preview.name)
+console.log(publicUser.name)`,
+    output: 'Ana\nAna',
+    challenge: 'Create a public profile object without a password field.',
+    challengeStarter: `const publicProfile = {
+  id: 1,
+  name: 'Luis',
+  password: 'remove-me',
+}`,
+    challengeTests: [
+      { name: 'keeps id and name', code: `return publicProfile.id === 1 && publicProfile.name === 'Luis'` },
+      { name: 'removes password', code: `return !('password' in publicProfile)` },
+    ],
+  },
+  {
+    id: 'ts-classes',
+    sectionId: 'typescript',
+    title: 'Classes',
+    explanation: 'A class is a blueprint for objects. TypeScript can type constructor values, properties, and methods.',
+    code: `class CartItem {
+  name: string
+  price: number
+
+  constructor(name: string, price: number) {
+    this.name = name
+    this.price = price
+  }
+
+  getLabel(): string {
+    return this.name + ' costs ' + this.price
+  }
+}
+
+console.log(new CartItem('Mouse', 20).getLabel())`,
+    output: 'Mouse costs 20',
+    challenge: 'Create a Product class with a getLabel method.',
+    challengeStarter: `class Product {
+  constructor(name, price) {
+    this.name = name
+    this.price = price
+  }
+
+  getLabel() {
+    // Return "name: price".
+  }
+}`,
+    challengeTests: [
+      { name: 'returns product label', code: `return new Product('Tea', 3).getLabel() === 'Tea: 3'` },
+    ],
+  },
+  {
+    id: 'ts-access-modifiers',
+    sectionId: 'typescript',
+    title: 'Access modifiers',
+    explanation: 'public, private, and protected control where class properties and methods can be used. private is common for internal details.',
+    code: `class Counter {
+  private count = 0
+
+  increase() {
+    this.count = this.count + 1
+    return this.count
+  }
+}
+
+console.log(new Counter().increase())`,
+    output: '1',
+    challenge: 'Create a counter object that only changes count through a method.',
+    challengeStarter: `function createCounter() {
+  let count = 0
+
+  return {
+    increase() {
+      // Increase and return count.
+    },
+  }
+}`,
+    challengeTests: [
+      { name: 'increases to 1', code: `const counter = createCounter(); return counter.increase() === 1` },
+      { name: 'keeps private state', code: `const counter = createCounter(); counter.increase(); return counter.increase() === 2` },
+    ],
+  },
+  {
+    id: 'ts-implements',
+    sectionId: 'typescript',
+    title: 'implements',
+    explanation: 'implements makes a class promise to match an interface. TypeScript checks that required methods and properties exist.',
+    code: `interface Saveable {
+  save(): string
+}
+
+class Note implements Saveable {
+  save() {
+    return 'Note saved'
+  }
+}
+
+console.log(new Note().save())`,
+    output: 'Note saved',
+    challenge: 'Create an object with a save method that returns "Saved".',
+    challengeStarter: `const note = {
+  save() {
+    // Return 'Saved'.
+  },
+}`,
+    challengeTests: [
+      { name: 'has save method', code: `return typeof note.save === 'function'` },
+      { name: 'returns Saved', code: `return note.save() === 'Saved'` },
+    ],
+  },
+  {
+    id: 'ts-modules',
+    sectionId: 'typescript',
+    title: 'Modules import/export',
+    explanation: 'Modules let files share code. export makes something available, and import brings it into another file.',
+    code: `// formatPrice.ts
+export function formatPrice(price: number) {
+  return '$' + price.toFixed(2)
+}
+
+// app.ts
+import { formatPrice } from './formatPrice'
+
+console.log(formatPrice(12))`,
+    output: '$12.00',
+    challenge: 'Create a formatPrice helper function.',
+    challengeStarter: `function formatPrice(price) {
+  // Return price with a dollar sign and two decimals.
+}`,
+    challengeTests: [
+      { name: 'formats whole number', code: `return formatPrice(12) === '$12.00'` },
+      { name: 'formats decimal', code: `return formatPrice(3.5) === '$3.50'` },
+    ],
+  },
+  {
+    id: 'ts-import-type',
+    sectionId: 'typescript',
+    title: 'import type',
+    explanation: 'import type imports only TypeScript types. It helps keep runtime JavaScript clean because types disappear after compilation.',
+    code: `// types.ts
+export type Product = { name: string; price: number }
+
+// ProductCard.ts
+import type { Product } from './types'
+
+function getLabel(product: Product) {
+  return product.name + ': ' + product.price
+}`,
+    output: 'The Product type is used for checking, not runtime code.',
+    challenge: 'Create a product label from a plain product object.',
+    challengeStarter: `const product = { name: 'Book', price: 12 }
+
+function getProductLabel(product) {
+  // Return "Book: 12" style text.
+}`,
+    challengeTests: [
+      { name: 'returns product label', code: `return getProductLabel(product) === 'Book: 12'` },
+    ],
+  },
+  {
+    id: 'ts-typeof-operator',
+    sectionId: 'typescript',
+    title: 'typeof type operator',
+    explanation: 'typeof can copy the type of an existing value. This is useful when a config object or example data already has the shape you want.',
+    code: `const defaultSettings = {
+  theme: 'light',
+  pageSize: 20,
+}
+
+type Settings = typeof defaultSettings
+
+const settings: Settings = { theme: 'dark', pageSize: 10 }
+
+console.log(settings.pageSize)`,
+    output: '10',
+    challenge: 'Create settings with theme and pageSize values.',
+    challengeStarter: `const settings = {
+  theme: '',
+  pageSize: 0,
+}`,
+    challengeTests: [
+      { name: 'theme is set', code: `return typeof settings.theme === 'string' && settings.theme.length > 0` },
+      { name: 'pageSize is positive', code: `return settings.pageSize > 0` },
+    ],
+  },
+  {
+    id: 'ts-as-const',
+    sectionId: 'typescript',
+    title: 'as const',
+    explanation: 'as const tells TypeScript to keep exact literal values and readonly arrays/objects instead of widening them to broad strings or numbers.',
+    code: `const routes = ['home', 'products', 'cart'] as const
+
+type Route = (typeof routes)[number]
+
+const currentRoute: Route = 'products'
+
+console.log(currentRoute)`,
+    output: 'products',
+    challenge: 'Create a list of allowed tabs and choose one valid tab.',
+    challengeStarter: `const tabs = ['home', 'settings', 'profile']
+const currentTab = ''`,
+    challengeTests: [
+      { name: 'currentTab is valid', code: `return tabs.includes(currentTab)` },
+    ],
+  },
+  {
+    id: 'ts-satisfies',
+    sectionId: 'typescript',
+    title: 'satisfies operator',
+    explanation: 'satisfies checks that a value matches a type while keeping the value’s specific inferred type. It is great for config objects.',
+    code: `type AppConfig = Record<string, { label: string; visible: boolean }>
+
+const menu = {
+  home: { label: 'Home', visible: true },
+  cart: { label: 'Cart', visible: false },
+} satisfies AppConfig
+
+console.log(menu.home.label)`,
+    output: 'Home',
+    challenge: 'Create a menu object where each item has label and visible.',
+    challengeStarter: `const menu = {
+  home: { label: 'Home', visible: true },
+  cart: { label: '', visible: false },
+}`,
+    challengeTests: [
+      { name: 'home has a label', code: `return menu.home.label === 'Home'` },
+      { name: 'cart has a label', code: `return menu.cart.label.length > 0` },
+      { name: 'visible values are booleans', code: `return typeof menu.home.visible === 'boolean' && typeof menu.cart.visible === 'boolean'` },
+    ],
+  },
+  {
+    id: 'ts-template-literal-types',
+    sectionId: 'typescript',
+    title: 'Template literal types',
+    explanation: 'Template literal types build string types from other string types. They are useful for routes, event names, and generated keys.',
+    code: `type Entity = 'user' | 'product'
+type Action = 'created' | 'deleted'
+type EventName = \`\${Entity}:\${Action}\`
+
+const eventName: EventName = 'user:created'
+
+console.log(eventName)`,
+    output: 'user:created',
+    challenge: 'Build an event name from an entity and action.',
+    challengeStarter: `function createEventName(entity, action) {
+  // Return "entity:action".
+}`,
+    challengeTests: [
+      { name: 'creates user event', code: `return createEventName('user', 'created') === 'user:created'` },
+      { name: 'creates product event', code: `return createEventName('product', 'deleted') === 'product:deleted'` },
+    ],
+  },
+  {
+    id: 'ts-mapped-types',
+    sectionId: 'typescript',
+    title: 'Mapped types',
+    explanation: 'A mapped type loops over keys at the type level. Utility types like Partial and Record are built from this idea.',
+    code: `type Flags<T> = {
+  [Key in keyof T]: boolean
+}
+
+type Product = { name: string; price: number }
+type ProductFlags = Flags<Product>
+
+const visibleFields: ProductFlags = { name: true, price: false }
+
+console.log(visibleFields.name)`,
+    output: 'true',
+    challenge: 'Create an object that marks fields as visible or hidden.',
+    challengeStarter: `const visibleFields = {
+  name: false,
+  price: false,
+}`,
+    challengeTests: [
+      { name: 'name is visible', code: `return visibleFields.name === true` },
+      { name: 'price is boolean', code: `return typeof visibleFields.price === 'boolean'` },
+    ],
+  },
+  {
+    id: 'ts-conditional-types',
+    sectionId: 'typescript',
+    title: 'Conditional types',
+    explanation: 'A conditional type chooses one type or another using an extends check. It is like an if statement for types.',
+    code: `type IsString<T> = T extends string ? true : false
+
+type NameCheck = IsString<'Ana'>
+type AgeCheck = IsString<22>
+
+const result: NameCheck = true
+
+console.log(result)`,
+    output: 'true',
+    challenge: 'Write a runtime function that checks whether a value is a string.',
+    challengeStarter: `function isString(value) {
+  // Return true only for strings.
+}`,
+    challengeTests: [
+      { name: 'true for string', code: `return isString('Ana') === true` },
+      { name: 'false for number', code: `return isString(22) === false` },
+    ],
+  },
+  {
+    id: 'ts-infer',
+    sectionId: 'typescript',
+    title: 'infer keyword',
+    explanation: 'infer captures part of a type inside a conditional type. It is often used to extract function return types or array item types.',
+    code: `type ArrayItem<T> = T extends Array<infer Item> ? Item : never
+
+type ProductNames = ArrayItem<string[]>
+
+const name: ProductNames = 'Keyboard'
+
+console.log(name)`,
+    output: 'Keyboard',
+    challenge: 'Write getFirst so it extracts the first item from an array.',
+    challengeStarter: `function getFirst(items) {
+  // Return the first item.
+}`,
+    challengeTests: [
+      { name: 'gets first string', code: `return getFirst(['Keyboard', 'Mouse']) === 'Keyboard'` },
+      { name: 'gets first number', code: `return getFirst([10, 20]) === 10` },
+    ],
+  },
+  {
+    id: 'ts-api-response-types',
+    sectionId: 'typescript',
+    title: 'API response types',
+    explanation: 'API response types describe the data your frontend expects from a server. This makes mapping and rendering safer.',
+    code: `type ApiResponse<T> = {
+  data: T
+  error?: string
+}
+
+type Product = { id: number; name: string }
+
+const response: ApiResponse<Product[]> = {
+  data: [{ id: 1, name: 'Tea' }],
+}
+
+console.log(response.data[0].name)`,
+    output: 'Tea',
+    challenge: 'Create a response object with a data array.',
+    challengeStarter: `const response = {
+  data: [],
+}`,
+    challengeTests: [
+      { name: 'data is an array', code: `return Array.isArray(response.data)` },
+      { name: 'has one item with name', code: `return response.data.length > 0 && typeof response.data[0].name === 'string'` },
+    ],
+  },
+  {
+    id: 'ts-async-functions',
+    sectionId: 'typescript',
+    title: 'Typed async functions',
+    explanation: 'An async function returns a Promise. In TypeScript, Promise<Product[]> means the awaited value is a product array.',
+    code: `type Product = { id: number; name: string }
+
+async function getProducts(): Promise<Product[]> {
+  return [{ id: 1, name: 'Tea' }]
+}
+
+const products = await getProducts()
+
+console.log(products[0].name)`,
+    output: 'Tea',
+    challenge: 'Create an async function that returns products.',
+    challengeStarter: `async function getProducts() {
+  // Return an array with one product.
+}`,
+    challengeTests: [
+      { name: 'returns product array', code: `return getProducts().then((products) => Array.isArray(products) && products[0].name === 'Tea')` },
+    ],
+  },
+  {
+    id: 'ts-error-state-types',
+    sectionId: 'typescript',
+    title: 'Error state types',
+    explanation: 'UI data often has loading, success, and error states. A union type helps you model those states clearly.',
+    code: `type LoadState =
+  | { status: 'loading' }
+  | { status: 'success'; data: string[] }
+  | { status: 'error'; message: string }
+
+const state: LoadState = { status: 'error', message: 'Could not load' }
+
+console.log(state.status)`,
+    output: 'error',
+    challenge: 'Create a state object for a successful load.',
+    challengeStarter: `const state = {
+  status: '',
+  data: [],
+}`,
+    challengeTests: [
+      { name: 'status is success', code: `return state.status === 'success'` },
+      { name: 'data has values', code: `return Array.isArray(state.data) && state.data.length > 0` },
+    ],
+  },
+  {
+    id: 'ts-form-types',
+    sectionId: 'typescript',
+    title: 'Form value types',
+    explanation: 'A form type keeps input values organized. It also makes validation easier because every field has a known type.',
+    code: `type LoginForm = {
+  email: string
+  password: string
+  rememberMe: boolean
+}
+
+const form: LoginForm = {
+  email: 'student@example.com',
+  password: 'secret',
+  rememberMe: true,
+}
+
+console.log(form.email)`,
+    output: 'student@example.com',
+    challenge: 'Create a login form object with email, password, and rememberMe.',
+    challengeStarter: `const loginForm = {
+  email: '',
+  password: '',
+  rememberMe: false,
+}`,
+    challengeTests: [
+      { name: 'email looks valid', code: `return loginForm.email.includes('@')` },
+      { name: 'password is not empty', code: `return loginForm.password.length > 0` },
+      { name: 'rememberMe is boolean', code: `return typeof loginForm.rememberMe === 'boolean'` },
+    ],
+  },
+  {
+    id: 'ts-local-storage-types',
+    sectionId: 'typescript',
+    title: 'localStorage types',
+    explanation: 'localStorage stores strings, so typed apps usually parse JSON and validate the result before trusting it.',
+    code: `type Settings = { theme: 'light' | 'dark' }
+
+const raw = localStorage.getItem('settings')
+const settings: Settings = raw ? JSON.parse(raw) : { theme: 'light' }
+
+console.log(settings.theme)`,
+    output: 'light or dark depending on saved data.',
+    challenge: 'Parse saved settings with a default fallback.',
+    challengeStarter: `function getSettings(raw) {
+  // If raw exists, parse it. Otherwise return { theme: 'light' }.
+}`,
+    challengeTests: [
+      { name: 'uses fallback', code: `return getSettings(null).theme === 'light'` },
+      { name: 'parses saved value', code: `return getSettings(JSON.stringify({ theme: 'dark' })).theme === 'dark'` },
+    ],
+  },
+  {
+    id: 'ts-config-types',
+    sectionId: 'typescript',
+    title: 'Config object types',
+    explanation: 'Config types protect settings that the rest of the app depends on, like feature flags, routes, and limits.',
+    code: `type AppConfig = {
+  appName: string
+  pageSize: number
+  features: {
+    cart: boolean
+    search: boolean
+  }
+}
+
+const config: AppConfig = {
+  appName: 'Study Playground',
+  pageSize: 20,
+  features: { cart: true, search: true },
+}
+
+console.log(config.features.search)`,
+    output: 'true',
+    challenge: 'Create a config object with appName, pageSize, and feature flags.',
+    challengeStarter: `const config = {
+  appName: '',
+  pageSize: 0,
+  features: {
+    search: false,
+  },
+}`,
+    challengeTests: [
+      { name: 'appName exists', code: `return config.appName.length > 0` },
+      { name: 'pageSize is positive', code: `return config.pageSize > 0` },
+      { name: 'search feature is enabled', code: `return config.features.search === true` },
+    ],
+  },
+  {
     id: 'react-props',
     sectionId: 'react',
     title: 'Props',
@@ -2320,16 +3033,42 @@ list?.addEventListener('click', (event) => {
     id: 'ts-any-unknown-never',
     sectionId: 'typescript',
     title: 'any / unknown / never',
-    explanation: 'any turns off checking, unknown requires checking before use, and never represents a value that should not happen.',
-    code: `function printValue(value: unknown) {
+    explanation: 'These three types are easy to confuse. any means TypeScript stops protecting you. unknown means the value could be anything, so you must check it before using it. never means this code path should not produce a value, usually because it throws an error or handles an impossible case.',
+    code: `// any: TypeScript allows anything, even unsafe code.
+let unsafeValue: any = 'hello'
+unsafeValue = 42
+
+// unknown: check the value before using string methods.
+function formatUnknown(value: unknown) {
   if (typeof value === 'string') {
     return value.toUpperCase()
   }
 
   return 'Not a string'
+}
+
+// never: this function does not return a normal value.
+function fail(message: string): never {
+  throw new Error(message)
+}
+
+console.log(formatUnknown('typescript'))
+console.log(formatUnknown(42))`,
+    output: 'TYPESCRIPT\nNot a string',
+    challenge: 'Use unknown and narrow it before reading string methods. Then write a function that throws an error for impossible values.',
+    challengeStarter: `function formatUnknown(value) {
+  // If value is a string, return it uppercase.
+  // Otherwise return 'Not a string'.
+}
+
+function fail(message) {
+  // Throw an Error with the message.
 }`,
-    output: 'String input returns uppercase. Other input returns Not a string.',
-    challenge: 'Use unknown and narrow it before reading string methods.',
+    challengeTests: [
+      { name: 'formats string values', code: `return formatUnknown('typescript') === 'TYPESCRIPT'` },
+      { name: 'rejects non-string values', code: `return formatUnknown(42) === 'Not a string'` },
+      { name: 'fail throws an error', code: `try { fail('Stop'); return false } catch (error) { return error instanceof Error && error.message === 'Stop' }` },
+    ],
   },
   {
     id: 'ts-tuples',
